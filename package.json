@@ -1,0 +1,35 @@
+{
+  "name": "cholera-map",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "preview": "vite preview",
+    "typecheck": "vue-tsc --noEmit",
+    "test": "tsx --test tests/analysis.test.ts",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "d3-contour": "^4.0.2",
+    "d3-delaunay": "^6.0.4",
+    "echarts": "^5.6.0",
+    "ol": "^10.6.1",
+    "proj4": "^2.15.0",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@types/d3-contour": "^3.0.6",
+    "@types/d3-delaunay": "^6.0.4",
+    "@vitejs/plugin-vue": "^6.0.0",
+    "playwright-core": "^1.55.0",
+    "tsx": "^4.19.0",
+    "typescript": "~5.8.3",
+    "vite": "^7.0.0",
+    "vue-tsc": "^3.0.0"
+  }
+}
